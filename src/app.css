@@ -1,0 +1,25 @@
+
+#centro {
+  display:flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  margin: 0%;
+}
+#izquierda {
+  display:flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  height: 100vh;
+  margin: 0%;
+}
+#derecha {
+  display:flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 100vh;
+  margin: 0%;
+}
