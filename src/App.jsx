@@ -1,18 +1,28 @@
-import "./app.css"
+import "./app.css";
+
 export const App = () => {
   return (
-    <>
-      <h1 id="izquierda">arriba</h1>
-      <h1 id="izquierda">centro</h1>
-      <h1 id="izquierda">abajo</h1>
+    <div className="app-container">
+      {/* FILA ARRIBA */}
+      <div className="fila">
+        <div className="palabra color-arriba">Arriba Izq</div>
+        <div className="palabra color-arriba">Arriba Cen</div>
+        <div className="palabra color-arriba">Arriba Der</div>
+      </div>
 
-      <h1 id="centro">arriba</h1>
-      <h1 id="centro">centro</h1>
-      <h1 id="centro">abajo</h1>
+      {/* FILA CENTRO */}
+      <div className="fila">
+        <div className="palabra color-centro">Centro Izq</div>
+        <div className="palabra color-centro">Centro Cen</div>
+        <div className="palabra color-centro">Centro Der</div>
+      </div>
 
-      <h1 id="derecha">arriba</h1>
-      <h1 id="derecha">centro</h1>
-      <h1 id="derecha">abajo</h1>
-    </>
+      {/* FILA ABAJO */}
+      <div className="fila">
+        <div className="palabra color-abajo">Abajo Izq</div>
+        <div className="palabra color-abajo">Abajo Cen</div>
+        <div className="palabra color-abajo">Abajo Der</div>
+      </div>
+    </div>
   );
 };
