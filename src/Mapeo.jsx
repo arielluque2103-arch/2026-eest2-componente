@@ -4,7 +4,7 @@ const Mapeo =()=>{
     return (
         <>
         {nummapa.map((nums,p)=>(
-           <h1>{nums}</h1> 
+           <h1>el numero es:{nums}</h1> 
         ))}
         </>
     );
