@@ -5,7 +5,7 @@ import Mapeo from "./Mapeo";
 
 export const App = () => {
   return (
-    
+    /*ww*/
   <>
   <Mapeo/>
   <Componente1
