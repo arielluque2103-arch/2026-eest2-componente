@@ -1,7 +1,7 @@
 interface Props {
   nombre?: string;
   edad: number;
-}
+} 
 
 const Componente1 = ({  nombre ,  edad }: Props) => {
   return (
