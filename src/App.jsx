@@ -1,3 +1,4 @@
+import Mapeo from "./Mapeo.jsx";
 import Componente from "./Componente.tsx";
 export const App = () => {
   return (
@@ -5,7 +6,9 @@ export const App = () => {
       <Componente 
       nombre ="pepe"
       edad ={"30"}
+      escuela="E.E.S.T"
       />
+      <Mapeo/>
     </>
   );
 };
