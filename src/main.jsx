@@ -1,17 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-
-import { Casitx } from './App.jsx'
-// Document Object Model(DOM) +
-//esto es otro comentario
+import './index.css'
+import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-   
-    <Casitx />
+    <App />
   </StrictMode>,
 )
-
-
-  
-

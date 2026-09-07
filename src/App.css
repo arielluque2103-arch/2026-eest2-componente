@@ -16,6 +16,16 @@
     outline-offset: 2px;
   }
 }
+table {
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+}
 
 .hero {
   position: relative;
@@ -181,9 +191,4 @@
     right: 0;
     border-right-color: var(--border);
   }
-}
-
-.negrin {
-  font-weight: bold;
-  color: #db2626;
 }
